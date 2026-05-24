@@ -23,6 +23,7 @@
     "@mastra/evals": "^1.2.2",
     "@mastra/libsql": "^1.11.1",
     "@mastra/loggers": "^1.1.1",
+    "@mastra/mcp": "^1.8.0",
     "@mastra/memory": "^1.19.0",
     "@mastra/observability": "^1.13.0",
     "zod": "^4.4.3"

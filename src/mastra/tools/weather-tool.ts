@@ -38,6 +38,7 @@ export const weatherTool = createTool({
   execute: async (inputData) => {
     return await getWeather(inputData.location);
   },
+  requireApproval: true,
 });
 
 const getWeather = async (location: string) => {

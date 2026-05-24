@@ -1,0 +1,6 @@
+- [x] Analyze current project configuration (OpenAI setup)
+- [x] Check provider registry for DeepSeek models
+- [x] Review Mastra docs for model configuration
+- [ ] Update .env to add DeepSeek API key
+- [ ] Update weather-agent.ts to use DeepSeek model
+- [ ] Verify changes compile successfully
